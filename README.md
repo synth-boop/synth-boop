@@ -1,16 +1,45 @@
-## Hi there 👋
+<div align="center">
+  <img src="./assets/banner.svg" alt="Synth (@synth-boop)" width="900">
+  <p><strong>Sup!</strong></p>
+  <p>
+    Discord <code>.synth.wave.</code>
+    &nbsp;·&nbsp;
+    <a href="https://www.instagram.com/deliriously_ishan/">Instagram</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:ishanaryan26@iitk.ac.in">Email</a>
+  </p>
+</div>
 
-<!--
-**synth-boop/synth-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">Tech stack</h2>
 
-Here are some ideas to get you started:
+<p align="center">
+  <strong>Systems</strong> &nbsp; <code>C</code> <code>C++</code> <code>Rust</code><br>
+  <strong>Full stack</strong> &nbsp; <code>React</code> <code>Node.js</code> <code>TypeScript</code> <code>MySQL</code> <code>PostgreSQL</code>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2 align="center">Featured projects</h2>
+
+| Project | Description |
+| --- | --- |
+| [Shellworks](https://github.com/synth-boop/shellworks) | An interactive workshop for building a Unix shell in C, with lessons and automated checks. |
+| [SynapseFS](https://github.com/GloriaeLator/SynapseFS) | Version control and a virtual filesystem for neural-network checkpoints. |
+| [Deebo's College](https://github.com/synth-boop/DeebosCollege) | A JEE college predictor and JoSAA counselling helper. |
+| [The Expressive Clock](https://github.com/synth-boop/expressive-clock) | A Material 3 Android clock with alarms, timers, a stopwatch, and a world clock. |
+| [Upsolve](https://github.com/synth-boop/upsolve-check) | A Codeforces practice coach that recommends problems based on your submission history. |
+
+<h2 align="center">GitHub activity</h2>
+
+<p align="center">
+  <a href="https://github.com/synth-boop">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=synth-boop&amp;theme=nightowl&amp;show_icons=true&amp;hide_border=true&amp;custom_title=Synth%20on%20GitHub">
+      <img src="https://github-stats-extended.vercel.app/api?username=synth-boop&amp;theme=default&amp;show_icons=true&amp;hide_border=true&amp;custom_title=Synth%20on%20GitHub" alt="GitHub stats for synth-boop" width="445">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://tenor.com/view/bongo-cat-transparent-table-tap-cute-tapping-table-gif-16269826">
+    <img src="./assets/bongo-cat.gif" alt="Bongo Cat tapping its paws" width="135">
+  </a>
+</p>
