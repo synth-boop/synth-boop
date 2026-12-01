@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" role="img" aria-labelledby="title">
+  <title id="title">Synth</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#07172e"/>
+      <stop offset="1" stop-color="#123566"/>
+    </linearGradient>
+    <linearGradient id="signal">
+      <stop stop-color="#56c7ff"/>
+      <stop offset="1" stop-color="#80a4ff"/>
+    </linearGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M25 0H0V25" fill="none" stroke="#92baff" stroke-opacity=".09"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="900" height="230" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="230" fill="url(#background)"/>
+    <rect width="900" height="230" fill="url(#grid)"/>
+    <g fill="none" stroke="url(#signal)" stroke-width="1.5" opacity=".62">
+      <path d="M0 119h79l13-18 15 34 18-53 19 71 17-34h113"/>
+      <path d="M626 119h112l17-34 19 71 18-53 15 34 13-18h80"/>
+    </g>
+  </g>
+  <text x="450" y="130" text-anchor="middle" fill="#f4f7fe" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="78" font-weight="700" letter-spacing="2">Synth</text>
+  <text x="450" y="166" text-anchor="middle" fill="#b7d3ff" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" letter-spacing="2">@synth-boop</text>
+</svg>
