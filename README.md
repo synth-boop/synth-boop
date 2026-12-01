@@ -3,7 +3,7 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-static.svg">
     <img src="./assets/banner.svg" alt="Synth" width="500">
   </picture>
-  <p><strong>Sup!</strong></p>
+  <p><strong>I like Systems Programming 🫠</strong></p>
   <p>
     <a href="https://discord.com/users/1175386316280696872"><img src="./assets/discord-badge.svg" alt="Discord profile" height="24"> <code>.synth.wave.</code></a>
     &nbsp;
@@ -43,6 +43,20 @@
 | [Deebo's College](https://github.com/synth-boop/DeebosCollege) | A JEE college predictor and JoSAA counselling helper. |
 | [The Expressive Clock](https://github.com/synth-boop/expressive-clock) | A Material 3 Android clock with alarms, timers, a stopwatch, and a world clock. |
 | [Upsolve](https://github.com/synth-boop/upsolve-check) | A Codeforces practice coach that recommends problems based on your submission history. |
+
+<div align="center">
+  <a href="https://github.com/synth-boop/shellworks">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/shellworks/banner-static.svg">
+      <img src="./assets/shellworks/banner.svg" alt="Shellworks" width="740">
+    </picture>
+  </a>
+  <p>Build a Unix shell in C. Here’s the first lesson, from starter code to three passing checks.</p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/shellworks/demo-poster.png">
+    <img src="./assets/shellworks/demo.gif" alt="Shellworks demo. The starter fails its prompt checks. Adding fputs and fflush before getline makes all three checks pass." width="870">
+  </picture>
+</div>
 
 <h2 align="center">GitHub activity</h2>
 
