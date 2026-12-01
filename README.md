@@ -18,8 +18,20 @@
 <h2 align="center">Tech stack</h2>
 
 <p align="center">
-  <strong>Systems</strong> &nbsp; <code>C</code> <code>C++</code> <code>Rust</code><br>
-  <strong>Full stack</strong> &nbsp; <code>React</code> <code>Node.js</code> <code>TypeScript</code> <code>MySQL</code> <code>PostgreSQL</code>
+  <strong>Languages</strong><br>
+  <img src="./assets/stack/c.svg" alt="C" height="32">
+  <img src="./assets/stack/cplusplus.svg" alt="C++" height="32">
+  <img src="./assets/stack/rust.svg" alt="Rust" height="32">
+  <img src="./assets/stack/python.svg" alt="Python" height="32">
+</p>
+
+<p align="center">
+  <strong>Full stack</strong><br>
+  <img src="./assets/stack/react.svg" alt="React" height="32">
+  <img src="./assets/stack/nodedotjs.svg" alt="Node.js" height="32">
+  <img src="./assets/stack/typescript.svg" alt="TypeScript" height="32">
+  <img src="./assets/stack/mysql.svg" alt="MySQL" height="32">
+  <img src="./assets/stack/postgresql.svg" alt="PostgreSQL" height="32">
 </p>
 
 <h2 align="center">Featured projects</h2>
