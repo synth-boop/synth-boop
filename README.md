@@ -1,12 +1,17 @@
 <div align="center">
-  <img src="./banner.svg" alt="Synth (@synth-boop)" width="900">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-static.svg">
+    <img src="./assets/banner.svg" alt="Synth" width="500">
+  </picture>
   <p><strong>Sup!</strong></p>
   <p>
-    Discord <code>.synth.wave.</code>
-    &nbsp;·&nbsp;
-    <a href="https://www.instagram.com/deliriously_ishan/">Instagram</a>
-    &nbsp;·&nbsp;
-    <a href="mailto:ishanaryan26@iitk.ac.in">Email</a>
+    <a href="https://discord.com/users/1175386316280696872"><img src="./assets/discord-badge.svg" alt="Discord profile" height="24"> <code>.synth.wave.</code></a>
+    &nbsp;
+    <a href="https://www.instagram.com/deliriously_ishan/"><img src="./assets/instagram-badge.svg" alt="Instagram" height="24"></a>
+    &nbsp;
+    <a href="mailto:ishanaryan26@iitk.ac.in"><img src="./assets/email-badge.svg" alt="Email" height="24"></a>
+    &nbsp;
+    <a href="https://www.linkedin.com/in/ishan-aryan-524a182b2/"><img src="./assets/linkedin-badge.svg" alt="LinkedIn" height="24"></a>
   </p>
 </div>
 
@@ -40,6 +45,6 @@
 
 <p align="center">
   <a href="https://tenor.com/view/bongo-cat-transparent-table-tap-cute-tapping-table-gif-16269826">
-    <img src="./bongo-cat.gif" alt="Bongo Cat tapping its paws" width="135">
+    <img src="./assets/bongo-cat.gif" alt="Bongo Cat tapping its paws" width="135">
   </a>
 </p>
