@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Synth (@synth-boop)" width="900">
+  <img src="./banner.svg" alt="Synth (@synth-boop)" width="900">
   <p><strong>Sup!</strong></p>
   <p>
     Discord <code>.synth.wave.</code>
@@ -40,6 +40,6 @@
 
 <p align="center">
   <a href="https://tenor.com/view/bongo-cat-transparent-table-tap-cute-tapping-table-gif-16269826">
-    <img src="./assets/bongo-cat.gif" alt="Bongo Cat tapping its paws" width="135">
+    <img src="./bongo-cat.gif" alt="Bongo Cat tapping its paws" width="135">
   </a>
 </p>
